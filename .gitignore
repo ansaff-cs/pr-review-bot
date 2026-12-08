@@ -1,0 +1,14 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets: never commit the GitHub App key, local config or Google Cloud credentials
+.env
+.env.*
+!.env.example
+*.pem
+*credentials*.json
+*service-account*.json
+*-key.json

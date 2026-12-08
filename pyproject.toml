@@ -1,0 +1,21 @@
+[project]
+name = "pr-review-bot"
+version = "0.1.0"
+description = "GitHub App that reviews pull requests with Gemini and posts inline comments; runs on Cloud Run"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "google-genai>=3.8.0",
+    "httpx>=0.29.0",
+    "pyjwt[crypto]>=2.15.1",
+    "starlette>=1.10.0",
+    "uvicorn>=0.56.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
